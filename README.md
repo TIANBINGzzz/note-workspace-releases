@@ -8,6 +8,12 @@ Download the [latest Windows release](https://github.com/TIANBINGzzz/note-worksp
 
 If you use version 2.x, quit the tray app and install version 1.0.0 once. After that, use the pet’s **Check for updates** menu or turn on automatic updates in **Settings → Client**.
 
+## macOS on Apple silicon
+
+Download the DMG ending in `-aarch64.dmg`, open it, and drag Note Workspace into Applications. [Latest release](https://github.com/TIANBINGzzz/note-workspace-releases/releases/latest)
+
+Version 1.0.6 has no Apple Developer ID signature or notarization. If macOS blocks the first launch, try opening the installed app once, then choose **Open Anyway** in **System Settings → Privacy & Security**. To receive future signed updates, enable **Settings → Client → Automatic updates**. You can also choose **Check for updates** from the pet menu.
+
 ## UOS V20 Professional 1060 amd64
 
 Both UOS packages use the same frontend and desktop behavior. The rendering engine differs by package.

@@ -12,7 +12,7 @@ If you use version 2.x, quit the tray app and install version 1.0.0 once. After 
 
 Download the DMG ending in `-aarch64.dmg`, open it, and drag Note Workspace into Applications. [Latest release](https://github.com/TIANBINGzzz/note-workspace-releases/releases/latest)
 
-Version 1.0.6 has no Apple Developer ID signature or notarization. If macOS blocks the first launch, try opening the installed app once, then choose **Open Anyway** in **System Settings → Privacy & Security**. To receive future signed updates, enable **Settings → Client → Automatic updates**. You can also choose **Check for updates** from the pet menu.
+The Mac download is distributed without Apple Developer ID signing or notarization. If macOS blocks the first launch, try opening the installed app once, then choose **Open Anyway** in **System Settings → Privacy & Security**. To receive future signed updates, enable **Settings → Client → Automatic updates**. You can also choose **Check for updates** from the pet menu.
 
 ## UOS V20 Professional 1060 amd64
 
